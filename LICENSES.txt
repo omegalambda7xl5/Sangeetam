@@ -4,7 +4,12 @@ use, copy, modify, merge, publish, distribute, sublicense and sell copies, provi
 is kept. It comes without any warranty.
 
   Lucide icons                      ISC       lucide.dev
-  Fonts: Akaya Telivigala, Anek     SIL Open Font License 1.1
+  Fonts: Akaya Telivigala, Anek, NTR, Chathura, Lakki Reddy, Plus Jakarta Sans, Fraunces, Noto Serif Telugu,
+         Baloo Tammudu 2, Sree Krushnadevaraya, OpenDyslexic     SIL Open Font License 1.1
+  Glass look                        after the design of Artefact (MIT / Apache 2.0), github.com/ArtefactApp/Artefact
+
+The font files here hold only the letters the app needs. The one made from OpenDyslexic carries another name inside,
+because its licence keeps that name for the original.
 
 Google's sign-in script is loaded from accounts.google.com when it is needed. It is not in this repository.
 
@@ -63,6 +68,12 @@ Anek: Copyright 2021 The Anek Project Authors (https://github.com/EkType/Anek)
 NTR: Copyright (c) 2012 Silicon Andhra (fonts.siliconandhra.org). Copyright (c) 2011 Joe Prince, Admix Designs (http://www.admixdesigns.com/) with Reserved Font Name Varela Round.
 Chathura: Copyright 2009 The Chathura Project Authors.
 Lakki Reddy: Copyright (c) 2011 Silicon Andhra (fonts.siliconandhra.org). Copyright (c) 2010 Font Diner, Inc DBA Sideshow.
+Plus Jakarta Sans: Copyright 2020 The Plus Jakarta Sans Project Authors (https://github.com/tokotype/PlusJakartaSans)
+Fraunces: Copyright 2020 The Fraunces Project Authors (github.com/undercasetype/Fraunces)
+Noto Serif Telugu: Copyright 2022 The Noto Project Authors (https://github.com/notofonts/telugu)
+Baloo Tammudu 2: Copyright 2019 The Baloo 2 Project Authors (https://github.com/EkType/Baloo2)
+Sree Krushnadevaraya: Copyright (c) 2012 Andhrapradesh Society for Knowledge Networks (fonts.siliconandhra.org). Copyright (c) 2011-2012, Sorkin Type Co (www.sorkintype.com) with Reserved Font Name 'Cantata'
+OpenDyslexic: Copyright (c) 2019-07-29, Abbie Gonzalez (https://abbiecod.es|support@abbiecod.es), with Reserved Font Name OpenDyslexic. Copyright (c) 12/2012 - 2019
 
 SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
 -----------------------------------------------------------

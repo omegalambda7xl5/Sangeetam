@@ -7,7 +7,11 @@ A music player for the songs in your Google Drive. It runs in Chrome on your And
 - Carries on with the screen off, with controls on the lock screen, earphones and car.
 - Keeps an album, singer, playlist or folder on the phone for offline, or fills a set amount of room with music by itself while you are on Wi-Fi.
 - Finds Telugu songs typed in English letters (`brahmam` finds బ్రహ్మం) and tidies names like `03 - Song [Site.com] 128kbps`.
-- Has no server. Your phone talks to Google directly, and the app can only *read* your Drive. It can't change or delete anything.
+- Finds songs that are in your Drive more than once and moves the copies you choose to Drive's bin.
+- Has twenty looks. Each draws its own covers, its own moving picture and its own wave.
+- Has no server. Your phone talks to Google directly, and the app can only *read* your Drive. The one exception is deleting copies: Google asks you for that permission at that moment, and the app forgets it when it is done.
+
+**New in 2.0:** everything Pustakam has that makes sense for music. Sixteen more looks, the Kakatiya gate, deleting copies, notes and stars, listening history with a daily goal, a PIN or fingerprint lock, a filter, lyric display, files from the phone, and Guess the song.
 
 If you already have Pustakam running, setup takes about ten minutes, because most of the Google part is done.
 
@@ -45,7 +49,7 @@ The app tries it by itself after you connect, and says **You stay signed in** wh
 
 ## Step 4. On the phone
 
-1. Open the address in Chrome. Pick one of the four looks if you like, then tap **Connect Google Drive** and choose your account. Google may say the app isn't verified, because you made it yourself: tap **Continue** and allow access.
+1. Open the address in Chrome. Pick a look if you like, then tap **Connect Google Drive** and choose your account. Google may say the app isn't verified, because you made it yourself: tap **Continue** and allow access.
 2. The app looks for songs in your Drive and lists the folders they are in. Leave the ones you want ticked and tap **Use**. If a folder is missing, look for it under **My Drive** or **Computers**.
 3. Tap **⋮** in Chrome, then **Add to Home screen**, then **Install**.
 
@@ -63,11 +67,13 @@ Pins, playlists, favourites, kept songs and your sign-in stay as they are. Nothi
 
 ## Everyday use
 
-**Home** starts with what you pinned, then what you were playing, then a shelf of mixes. To pin a folder, album, singer or playlist, hold your finger on it and choose **Pin to the start**. More mixes appear as you listen: favourites, not in a while, never played, calm, lively.
+**Home** starts with the minutes you listened today, then what you pinned, then what you were playing, then a shelf of mixes. Long recordings that you have not finished wait under **Carry on listening**. **Pick one for me** finds a song when you can't decide. To pin a folder, album, singer or playlist, hold your finger on it and choose **Pin to the start**. More mixes appear as you listen: favourites, not in a while, never played, calm, lively.
 
-**Library** can be a grid, a small grid, large pictures, a list, or folded, with the button beside the sorting. Each tab remembers its own layout. Songs can be sorted by quality.
+**Library** can be a grid, a small grid, large pictures, a list, folded, or records on a shelf, with the button beside the sorting. Each tab remembers its own layout. Songs can be sorted by quality, by your stars or by when you last heard them. The **filter** button narrows them down: never played, in Telugu letters, FLAC only, on this phone, and so on.
 
-**A song's menu (⋮)** has Play next, Add to queue, Favourite, Keep, playlists, songs like this, and details. Hold a finger on a song to choose several. What you take out of the queue, a playlist or the phone comes back with **Undo** for a few seconds.
+**Search** also looks inside the lyrics that are on the phone: type a few words and tap the button under the results.
+
+**A song's menu (⋮)** has Play next, Add to queue, Favourite, Keep, playlists, songs like this, stars and a note, details, and **Open in Google Drive**. Hold a finger on a song to choose several. What you take out of the queue, a playlist or the phone comes back with **Undo** for a few seconds.
 
 **The band at the bottom** follows your finger: swipe it sideways for the next or the previous song, tap it or pull it up for the playing screen.
 
@@ -75,6 +81,9 @@ Pins, playlists, favourites, kept songs and your sign-in stay as they are. Nothi
 
 - Under the wave is the kind of file, for example `FLAC 24-bit 96 kHz 1,743 kbps`. The small cloud means it is coming from Drive, the small phone that it is already on the phone. Tap it for everything the app knows about the file, and to choose how much of it to show. It can also stand beside every song in the lists.
 - The picture above moves with the song. *Lyrics* come from inside the song, from a `.lrc` file with the same name in the same Drive folder, or from what you paste. **Time the lines** lets you tap along once so the words follow the singer.
+- The Kakatiya gate stands round the picture. A tap on the Nandi on the right brings the next song, the one on the left the song before. It can be switched off in Settings.
+- *Mark* remembers the moment you are at. Hold a line of the lyrics to colour it or to write beside it. Marks show on the wave.
+- **⋮**, then **Display** has the size and kind of the letters, one line at a time, lyrics that move by themselves, brightness, warm light, keeping the screen on, and full screen.
 - *Queue* shows what comes next. Drag a song by the handle on its right, or tap the handle to send it to the top, one up, one down or to the end.
 - *Sleep* stops the music after a while and fades it out. *Sound* has the speed, the equaliser, a setting for old recordings, night listening, repeating a part, the pitch, and lowering the singer's voice to sing along.
 
@@ -82,11 +91,53 @@ The windows that come up from below, such as the queue, go away when you pull th
 
 **On this phone** shows what is kept and how much room it takes. **Always something here** lets the app keep 500 MB to 20 GB of music by itself: favourites, what you play most, what is new, and a changing pick of the rest. It only downloads on Wi-Fi. **Pack for a trip** asks for a number of hours and downloads that much music.
 
-**Settings** has the four looks (Silk and sand, Muggu, Festival lights, Painted signs), each in light, dark and black. Under **On the go** you choose what may be streamed over mobile data and see how much was used this month. Further down are blending songs into each other, even loudness, a car screen with very large buttons, finding copies, and a list of every address the app has contacted.
+**Notes**, a tab in the Library, has every moment and line you marked, your stars and your own words. A short review brings a few of your lines back each day, so that you learn them by heart. The button at the end saves everything as a Word file.
+
+**Listening history** opens when you tap the minutes at the top of Home: today against your goal, this week, the last 18 weeks, and the singers and songs you play most. The goal is 30 minutes until you choose another one, or none.
+
+**Files from the phone.** Settings and the tab On this phone have **Play a file from this phone**. On Android you can also share a song from another app to Sangeetam, on the PC you can drop files on the window. They play from where they are and are not put into your library.
+
+**Settings** has the looks, each in light and dark, most of them in black too. **See all** shows the twenty of them and says what each one does. Under **On the go** you choose what may be streamed over mobile data and see how much was used this month. Further down are blending songs into each other, even loudness, a voice that says the name of each song, a car screen with very large buttons, a lock with a PIN or your fingerprint, and a list of every address the app has contacted.
+
+The voice is the one that is on your phone. For names in Telugu letters the phone needs a Telugu voice; you find it in the phone's settings under text to speech. Voices that work through a server are never used.
 
 On a PC: space plays and pauses, N and P go to the next and previous song, / searches, ? shows the rest.
 
 If the music stops when the screen goes off, open the phone's settings for Chrome, then **Battery**, and choose **Unrestricted**.
+
+## Deleting copies of songs
+
+1. Open **Settings** and tap **Delete copies of songs**. The app compares the sum that Drive keeps of every file, so a copy is found even when it has another name.
+2. **Same file** lists files that are exactly the same. **Same song** lists the same title in different files, for example a 128 kbps and a 320 kbps one. Choose which one should stay: the best sound, the smallest, or the one you had first. If your music is in Drive twice, once from the PC and once uploaded by hand, tap the folder whose copies you want to keep. Tap a single file to change the choice for that song. One of each song always stays.
+3. If two songs only look alike, tap **These are different songs**. The app won't ask again.
+4. Tap **Delete**. Google opens a window and asks whether Sangeetam may change files in your Drive. Google may say again that the app isn't verified, as on the first day: tap **Continue**. The app keeps this permission only until the job is done.
+   With hundreds of copies this takes a few minutes, because Google allows only so many changes a minute. If the app is closed halfway, nothing is lost: open the page again and delete the rest.
+5. The files go to Drive's bin and stay there for 30 days. **Undo** works at once; later, the list **In Drive's bin** on the same page brings them back.
+
+Favourites, playlists, counts, notes and songs kept offline go over to the file that stays, on all your devices.
+
+If the folder is mirrored from your PC by Google Drive for desktop, the copies are deleted on the PC too. Files that somebody else shared with you can only be deleted by them; the app leaves them out.
+
+## If something goes wrong
+
+| What you see | What to do |
+|---|---|
+| GitHub's 404 page | The address needs the same capitals as the repository: `.../Sangeetam/`. After an upload, give it two or three minutes. |
+| `Error 400: origin_mismatch` | In the Google console, **Authorised JavaScript origins** must have `https://YOUR-GITHUB-USERNAME.github.io` with nothing after it. Pustakam uses the same line. |
+| **Stay signed in** goes off by itself | The redirect address in step 3 has a typing mistake, or it was saved less than five minutes ago. |
+| `Access blocked` | Add your Gmail address under **Audience**, **Test users**. |
+| Google's window doesn't open | Allow pop-ups for the site in Chrome's site settings. |
+| The app is still the old version | Close it and open it again. If GitHub was still busy with the upload, the app waits until every file is there. |
+| Sangeetam isn't in Android's Share list | Chrome adds it a day or two after the update. To do it sooner, type `chrome://webapks` in Chrome's address bar, find Sangeetam, tap **Update**, and close the app. |
+| You forgot the PIN | On the lock screen tap **Forgot the PIN?** and sign in with the same Google account. |
+
+## Before you share it
+
+The site is public, so anyone with the address can open the app. Nobody can sign in with it unless you add them to the test users of your Google project, and your songs, notes and counts are never on the site.
+
+- Keep songs, covers and shared Drive links out of the repository.
+- Leave `LICENSES.txt` where it is. The fonts and icons are free, and ask for their notices to travel with them.
+- The Client ID in `config.js` is meant to be public. The client *secret* is not: never put it in a file here.
 
 ## Changing the app
 

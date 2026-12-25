@@ -1,1 +1,1 @@
-var e={d:2,gap:29},r=0,t=0,f=0;function s(n){let i=n-r;return i<e.gap?!1:(r=n,i>400?t=f=0:(f+=i,++t===60&&(f/t>e.gap+21&&(e.d>1?e.d=e.d>1.5?1.4:1:e.gap=60),t=f=0)),!0)}export{e as a,s as b};
+var e={d:2,gap:29},i=(s,t=60,n=62)=>s.closest?.(".gated")?[7,7]:[t,n],f=0,r=0,a=0;function l(s){let t=s-f;return t<e.gap?!1:(f=s,t>400?r=a=0:(a+=t,++r===60&&(a/r>e.gap+21&&(e.d>1?e.d=e.d>1.5?1.4:1:e.gap=60),r=a=0)),!0)}export{e as a,i as b,l as c};
