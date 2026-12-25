@@ -8,8 +8,10 @@ A music player for the songs in your Google Drive. It runs in Chrome on your And
 - Keeps an album, singer, playlist or folder on the phone for offline, or fills a set amount of room with music by itself while you are on Wi-Fi.
 - Finds Telugu songs typed in English letters (`brahmam` finds బ్రహ్మం) and tidies names like `03 - Song [Site.com] 128kbps`.
 - Finds songs that are in your Drive more than once and moves the copies you choose to Drive's bin.
-- Has twenty looks. Each draws its own covers, its own moving picture and its own wave.
+- Has twenty looks: the seventeen of Pustakam and three made only for music. Each has its own covers, its own moving picture, its own letters and its own Home.
 - Has no server. Your phone talks to Google directly, and the app can only *read* your Drive. The one exception is deleting copies: Google asks you for that permission at that moment, and the app forgets it when it is done.
+
+**New in 2.1:** the looks are now the ones you know from Pustakam, down to the station board with its signal, the water gauge, the palm-leaf plank and the garland under the lintel. And the app moves: the playing screen grows out of the song at the bottom and follows your finger, the menu folds away while you scroll, the Library can be pushed sideways, and pictures and colours flow from one song into the next. **Calm** in Settings keeps everything still. **Another look every day** changes the look by itself each morning.
 
 **New in 2.0:** everything Pustakam has that makes sense for music. Sixteen more looks, the Kakatiya gate, deleting copies, notes and stars, listening history with a daily goal, a PIN or fingerprint lock, a filter, lyric display, files from the phone, and Guess the song.
 
@@ -69,13 +71,15 @@ Pins, playlists, favourites, kept songs and your sign-in stay as they are. Nothi
 
 **Home** starts with the minutes you listened today, then what you pinned, then what you were playing, then a shelf of mixes. Long recordings that you have not finished wait under **Carry on listening**. **Pick one for me** finds a song when you can't decide. To pin a folder, album, singer or playlist, hold your finger on it and choose **Pin to the start**. More mixes appear as you listen: favourites, not in a while, never played, calm, lively.
 
-**Library** can be a grid, a small grid, large pictures, a list, folded, or records on a shelf, with the button beside the sorting. Each tab remembers its own layout. Songs can be sorted by quality, by your stars or by when you last heard them. The **filter** button narrows them down: never played, in Telugu letters, FLAC only, on this phone, and so on.
+**Library** has its pages side by side: push the page to the left or right, or tap a name at the top. It can be a grid, a small grid, large pictures, a list, folded, or records on a shelf, with the button beside the sorting. Each tab remembers its own layout. Songs can be sorted by quality, by your stars or by when you last heard them. The **filter** button narrows them down: never played, in Telugu letters, FLAC only, on this phone, and so on.
 
 **Search** also looks inside the lyrics that are on the phone: type a few words and tap the button under the results.
 
 **A song's menu (⋮)** has Play next, Add to queue, Favourite, Keep, playlists, songs like this, stars and a note, details, and **Open in Google Drive**. Hold a finger on a song to choose several. What you take out of the queue, a playlist or the phone comes back with **Undo** for a few seconds.
 
-**The band at the bottom** follows your finger: swipe it sideways for the next or the previous song, tap it or pull it up for the playing screen.
+**The song at the bottom** follows your finger: swipe it sideways for the next or the previous song. Tap it or pull it up, and it grows into the playing screen. You can stop halfway and let go; it goes where you were pushing it. Its line swings like a string while the music plays.
+
+**The menu** under it folds into one round button when you scroll down, so that you see more. Scroll up a little, or tap the button, and it opens again. You can also hold the coloured mark and slide it along.
 
 **On the playing screen** swipe sideways for the next song, down to close, and tap twice on the left or right half to jump 10 seconds. Drag along the wave to move through the song. Tap the singer or the album under the title to go there.
 
@@ -97,7 +101,7 @@ The windows that come up from below, such as the queue, go away when you pull th
 
 **Files from the phone.** Settings and the tab On this phone have **Play a file from this phone**. On Android you can also share a song from another app to Sangeetam, on the PC you can drop files on the window. They play from where they are and are not put into your library.
 
-**Settings** has the looks, each in light and dark, most of them in black too. **See all** shows the twenty of them and says what each one does. Under **On the go** you choose what may be streamed over mobile data and see how much was used this month. Further down are blending songs into each other, even loudness, a voice that says the name of each song, a car screen with very large buttons, a lock with a PIN or your fingerprint, and a list of every address the app has contacted.
+**Settings** has the looks, all in one row to swipe through, each in light and dark, most of them in black too. **See all** shows the twenty of them and says what each one does. **Another look every day** lets them take turns. Below that you choose how much moves: **Lively** or **Calm**. Under **On the go** you choose what may be streamed over mobile data and see how much was used this month. Further down are blending songs into each other, even loudness, a voice that says the name of each song, a car screen with very large buttons, a lock with a PIN or your fingerprint, and a list of every address the app has contacted.
 
 The voice is the one that is on your phone. For names in Telugu letters the phone needs a Telugu voice; you find it in the phone's settings under text to speech. Voices that work through a server are never used.
 
@@ -129,6 +133,7 @@ If the folder is mirrored from your PC by Google Drive for desktop, the copies a
 | Google's window doesn't open | Allow pop-ups for the site in Chrome's site settings. |
 | The app is still the old version | Close it and open it again. If GitHub was still busy with the upload, the app waits until every file is there. |
 | Sangeetam isn't in Android's Share list | Chrome adds it a day or two after the update. To do it sooner, type `chrome://webapks` in Chrome's address bar, find Sangeetam, tap **Update**, and close the app. |
+| Nothing moves, or an older phone feels slow | Settings, under Look, has **Lively** and **Calm**. If your phone is set to remove animations, the app starts calm until you choose Lively. |
 | You forgot the PIN | On the lock screen tap **Forgot the PIN?** and sign in with the same Google account. |
 
 ## Before you share it

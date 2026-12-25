@@ -4,7 +4,7 @@ use, copy, modify, merge, publish, distribute, sublicense and sell copies, provi
 is kept. It comes without any warranty.
 
   Lucide icons                      ISC       lucide.dev
-  Fonts: Akaya Telivigala, Anek, NTR, Chathura, Lakki Reddy, Plus Jakarta Sans, Fraunces, Noto Serif Telugu,
+  Fonts: Akaya Telivigala, Anek, Chathura, Lakki Reddy, Plus Jakarta Sans, Fraunces, Noto Serif Telugu,
          Baloo Tammudu 2, Sree Krushnadevaraya, OpenDyslexic     SIL Open Font License 1.1
   Glass look                        after the design of Artefact (MIT / Apache 2.0), github.com/ArtefactApp/Artefact
 
@@ -64,8 +64,7 @@ SOFTWARE.
 Fonts, SIL Open Font License 1.1
 ==============================================================================
 Akaya Telivigala: Copyright 2015 The Akaya Telivigala Project Authors (https://github.com/vaishnavimurthy/Akaya-Telivigala)
-Anek: Copyright 2021 The Anek Project Authors (https://github.com/EkType/Anek)
-NTR: Copyright (c) 2012 Silicon Andhra (fonts.siliconandhra.org). Copyright (c) 2011 Joe Prince, Admix Designs (http://www.admixdesigns.com/) with Reserved Font Name Varela Round.
+Anek: Copyright 2021 The Anek Project Authors (https://github.com/EkType/Anek). The Devanagari word on the station board is drawn from Anek Devanagari.
 Chathura: Copyright 2009 The Chathura Project Authors.
 Lakki Reddy: Copyright (c) 2011 Silicon Andhra (fonts.siliconandhra.org). Copyright (c) 2010 Font Diner, Inc DBA Sideshow.
 Plus Jakarta Sans: Copyright 2020 The Plus Jakarta Sans Project Authors (https://github.com/tokotype/PlusJakartaSans)
