@@ -1,0 +1,1 @@
+import{f as p}from"./muggu-shared.js";import{d as s}from"./lights-shared.js";import{d as a}from"./letters-shared.js";import{b as m}from"./looks.js";import{i as r}from"./plate-shared.js";var l={muggu:p,lights:s,letters:a},u=(o,i,t)=>l[t.look]?l[t.look](o,i,m(t.look).sets[t.silk],t):r(o,i,t);export{u as a};
