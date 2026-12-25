@@ -1,1 +1,1 @@
-import{a}from"./painters-shared.js";import"./muggu-shared.js";import"./lights-shared.js";import"./letters-shared.js";import"./looks.js";import"./plate-shared.js";import"./shared.js";export{a as paint};
+import{a}from"./painters-shared.js";import"./muggu-shared.js";import"./lights-shared.js";import"./letters-shared.js";import"./pace.js";import"./looks.js";import"./plate-shared.js";import"./shared.js";export{a as paint};
