@@ -5,11 +5,16 @@ A music player for the songs in your Google Drive. It runs in Chrome on your And
 - Plays MP3, M4A, FLAC, OGG, OPUS, WebM and WAV straight from Drive. WMA files show up in the list but no browser can play them (Settings says how to convert them). The same goes for Apple Lossless in Chrome.
 - Shows what kind of file is playing: type, bitrate, sample rate, bit depth, and whether it comes from Drive or from the phone.
 - Carries on with the screen off, with controls on the lock screen, earphones and car.
+- Plays every song in a small world that turns, from sunrise to night. There are six: the old city, Vizag beach, a temple tank, the cable bridge, a village and a little station.
+- Copes with a weak connection: a song that would stop and start is loaded completely first, and FLAC files can have small MP3 copies that take over.
+- Has widgets for Android's home screen, and a floating player for the PC and the phone.
 - Keeps an album, singer, playlist or folder on the phone for offline, or fills a set amount of room with music by itself while you are on Wi-Fi.
 - Finds Telugu songs typed in English letters (`brahmam` finds బ్రహ్మం) and tidies names like `03 - Song [Site.com] 128kbps`.
 - Finds songs that are in your Drive more than once and moves the copies you choose to Drive's bin.
 - Has twenty looks: the seventeen of Pustakam and three made only for music. Each has its own covers, its own moving picture, its own letters and its own Home.
 - Has no server. Your phone talks to Google directly, and the app can only *read* your Drive. The one exception is deleting copies: Google asks you for that permission at that moment, and the app forgets it when it is done.
+
+**New in 3.0:** six small worlds that turn, on Home and on the playing screen. The Fluid glass look is made anew, with clear panes that bend what lies behind them. A slow connection no longer cuts songs up. There are widgets for the home screen of an Android phone, and a small player that floats above other windows.
 
 **New in 2.1:** the looks are now the ones you know from Pustakam, down to the station board with its signal, the water gauge, the palm-leaf plank and the garland under the lintel. And the app moves: the playing screen grows out of the song at the bottom and follows your finger, the menu folds away while you scroll, the Library can be pushed sideways, and pictures and colours flow from one song into the next. **Calm** in Settings keeps everything still. **Another look every day** changes the look by itself each morning.
 
@@ -57,10 +62,20 @@ The app tries it by itself after you connect, and says **You stay signed in** wh
 
 You don't have to wait for an upload to finish. New songs turn up in the app by themselves as Drive receives them, or tap **Settings**, **Look again**.
 
+## Step 5. Widgets, if you want them (Android)
+
+A web app can't put widgets on the home screen by itself. They come as a second, tiny app, `widget.apk`, which lies next to the other files.
+
+1. In Sangeetam on the phone open **Settings** and tap **Widgets for the home screen**, then **Download the widget app**.
+2. Open the downloaded file. The first time, Android asks whether Chrome may install apps: allow it. Android also warns about every app that isn't from the Play Store.
+3. Open **Sangeetam widget** and tap **Put it on the home screen** under the one you like: a world with buttons, a square one, or a row of buttons.
+
+The arrow in the corner of a widget brings another world. A tap on the world opens Sangeetam and plays the songs that live there. The widget app asks for no permission. It can't go online and can't see what you listen to, so a widget can't show the name of the song.
+
 ## When there is a new version
 
 1. Unzip the new `sangeetam.zip`, open the `sangeetam` folder and press Ctrl+A.
-2. On github.com open your `Sangeetam` repository, click **Add file**, then **Upload files**, and drag everything onto the page. Files with the same name are replaced. Click **Commit changes**.
+2. On github.com open your `Sangeetam` repository, click **Add file**, then **Upload files**, and drag everything onto the page. (There are fewer than 100 files, which is what GitHub takes at once.) Files with the same name are replaced. Click **Commit changes**.
 3. Wait two or three minutes and open the app. It says that a new version is ready: tap **Update**. If it doesn't, close the app and open it again, or go to **Settings** and tap **Check for an update**.
 
 Pins, playlists, favourites, kept songs and your sign-in stay as they are. Nothing in Google has to be changed.
@@ -84,7 +99,8 @@ Pins, playlists, favourites, kept songs and your sign-in stay as they are. Nothi
 **On the playing screen** swipe sideways for the next song, down to close, and tap twice on the left or right half to jump 10 seconds. Drag along the wave to move through the song. Tap the singer or the album under the title to go there.
 
 - Under the wave is the kind of file, for example `FLAC 24-bit 96 kHz 1,743 kbps`. The small cloud means it is coming from Drive, the small phone that it is already on the phone. Tap it for everything the app knows about the file, and to choose how much of it to show. It can also stand beside every song in the lists.
-- The picture above moves with the song. *Lyrics* come from inside the song, from a `.lrc` file with the same name in the same Drive folder, or from what you paste. **Time the lines** lets you tap along once so the words follow the singer.
+- The world above turns with the song. The sun rises at the start and sets at the end, and the lamps come on for the last part. Push the world with a finger to spin it. Tap its name to choose another place for this album, or to keep one light: day, sunset, night, or like outside. *Sand* (it has another name in other looks) brings back the picture of the look.
+- *Lyrics* come from inside the song, from a `.lrc` file with the same name in the same Drive folder, or from what you paste. **Time the lines** lets you tap along once so the words follow the singer.
 - The Kakatiya gate stands round the picture. A tap on the Nandi on the right brings the next song, the one on the left the song before. It can be switched off in Settings.
 - *Mark* remembers the moment you are at. Hold a line of the lyrics to colour it or to write beside it. Marks show on the wave.
 - **⋮**, then **Display** has the size and kind of the letters, one line at a time, lyrics that move by themselves, brightness, warm light, keeping the screen on, and full screen.
@@ -92,6 +108,12 @@ Pins, playlists, favourites, kept songs and your sign-in stay as they are. Nothi
 - *Sleep* stops the music after a while and fades it out. *Sound* has the speed, the equaliser, a setting for old recordings, night listening, repeating a part, the pitch, and lowering the singer's voice to sing along.
 
 The windows that come up from below, such as the queue, go away when you pull them down.
+
+**On a weak connection** the app measures how fast songs arrive. When a song would run dry, it is loaded completely before it starts, and the button shows how far that is and how long it takes. **Play now** starts it anyway. Under **Settings**, **On the go** you can choose otherwise: start as soon as it can run through, or always at once.
+
+FLAC and WAV files are five to ten times as large as an MP3. After you have played one, the app makes a small MP3 copy of it on your phone. When the line is too slow for the file, or gets weak in the middle of it, the copy plays instead, and the playing screen says so. **Small copies for weak connections** in the same place makes them for your favourites and what you play most, or for all of these files, and keeps them in a hidden folder of your own Drive, so that every device can use them. That takes room in Drive: about 7.5 MB for a song of four minutes. Making them needs the whole file once, so do it on Wi-Fi.
+
+**The floating player** is in the menu (⋮) of the playing screen. On a PC it is a small window that stays above the others, with buttons. On a phone it is a small moving picture that stays when you go to another app.
 
 **On this phone** shows what is kept and how much room it takes. **Always something here** lets the app keep 500 MB to 20 GB of music by itself: favourites, what you play most, what is new, and a changing pick of the rest. It only downloads on Wi-Fi. **Pack for a trip** asks for a number of hours and downloads that much music.
 
@@ -134,6 +156,9 @@ If the folder is mirrored from your PC by Google Drive for desktop, the copies a
 | The app is still the old version | Close it and open it again. If GitHub was still busy with the upload, the app waits until every file is there. |
 | Sangeetam isn't in Android's Share list | Chrome adds it a day or two after the update. To do it sooner, type `chrome://webapks` in Chrome's address bar, find Sangeetam, tap **Update**, and close the app. |
 | Nothing moves, or an older phone feels slow | Settings, under Look, has **Lively** and **Calm**. If your phone is set to remove animations, the app starts calm until you choose Lively. |
+| The world is a plain record | The phone or the browser has 3D switched off, or the world has not been fetched yet and there is no internet. |
+| Android refuses to install the widget | Settings, Apps, Special app access, **Install unknown apps**, Chrome. If **Play Protect** asks, choose to install it anyway, or leave it: the app itself doesn't need it. |
+| The play button of a widget starts another app | Android gives the button to the app that played last. Start a song in Sangeetam once. |
 | You forgot the PIN | On the lock screen tap **Forgot the PIN?** and sign in with the same Google account. |
 
 ## Before you share it
@@ -141,9 +166,9 @@ If the folder is mirrored from your PC by Google Drive for desktop, the copies a
 The site is public, so anyone with the address can open the app. Nobody can sign in with it unless you add them to the test users of your Google project, and your songs, notes and counts are never on the site.
 
 - Keep songs, covers and shared Drive links out of the repository.
-- Leave `LICENSES.txt` where it is. The fonts and icons are free, and ask for their notices to travel with them.
+- Leave `LICENSES.txt` where it is. The fonts, the icons and the MP3 maker are free, and ask for their notices to travel with them.
 - The Client ID in `config.js` is meant to be public. The client *secret* is not: never put it in a file here.
 
 ## Changing the app
 
-The source is in `source.zip`. Unzip it, run `npm install`, change something in `src`, and run `npm run build`. The new app is in `dist`.
+The source is in `source.zip`. Unzip it, run `npm install`, change something in `src`, and run `npm run build`. The new app is in `dist`. The small worlds are described in `build/worlds` and made with `node build/worlds/make.mjs`; the widget app is in `widget`.
