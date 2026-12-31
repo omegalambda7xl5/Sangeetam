@@ -1,5 +1,7 @@
 # Sangeetam
 
+![Sangeetam 4.6 in the look Phone 8.1](screenshot.jpg)
+
 A music player for the songs in your Google Drive. It runs in Chrome on your Android phone and on your PC, installs with its own icon, and streams your library without filling the phone.
 
 - Plays MP3, M4A, FLAC, OGG, OPUS, WebM and WAV straight from Drive. WMA files show up in the list but no browser can play them (Settings says how to convert them). The same goes for Apple Lossless in Chrome.
@@ -7,12 +9,14 @@ A music player for the songs in your Google Drive. It runs in Chrome on your And
 - Carries on with the screen off, with controls on the lock screen, earphones and car.
 - Plays every song in a small world that turns, from sunrise to night. There are six: the old city, Vizag beach, a temple tank, the cable bridge, a village and a little station.
 - Copes with a weak connection: a song that would stop and start is loaded completely first, and FLAC files can have small MP3 copies that take over.
-- Has widgets for Android's home screen, and a floating player for the PC and the phone.
+- Comes as a website and as an Android app of its own, `Sangeetam.apk`, with widgets, a player on the lock screen and no browser around it. There is a floating player for the PC and the phone.
 - Keeps an album, singer, playlist or folder on the phone for offline, or fills a set amount of room with music by itself while you are on Wi-Fi.
 - Finds Telugu songs typed in English letters (`brahmam` finds బ్రహ్మం) and tidies names like `03 - Song [Site.com] 128kbps`.
 - Finds songs that are in your Drive more than once and moves the copies you choose to Drive's bin.
-- Has twenty looks: the seventeen of Pustakam and three made only for music. Each has its own covers, its own moving picture, its own letters and its own Home.
+- Has twenty-three looks: the seventeen of Pustakam and six made only for music. Among those are Liquid glass and Phone 8.1, which follows the music app of Windows Phone 8.1. Each has its own covers, its own moving picture, its own letters and its own Home.
 - Has no server. Your phone talks to Google directly, and the app can only *read* your Drive. The one exception is deleting copies: Google asks you for that permission at that moment, and the app forgets it when it is done.
+
+**New in 4.6:** Phone 8.1, in glass or plain black, with a choice of accent colours. Before that, since 3.0: the Android app, the looks Flow and Liquid glass, a pause between songs, 105 equaliser presets, a sleep timer, low power mode, and a new icon with sitar, violin and tabla.
 
 **New in 3.0:** six small worlds that turn, on Home and on the playing screen. The Fluid glass look is made anew, with clear panes that bend what lies behind them. A slow connection no longer cuts songs up. There are widgets for the home screen of an Android phone, and a small player that floats above other windows.
 
@@ -62,21 +66,21 @@ The app tries it by itself after you connect, and says **You stay signed in** wh
 
 You don't have to wait for an upload to finish. New songs turn up in the app by themselves as Drive receives them, or tap **Settings**, **Look again**.
 
-## Step 5. Widgets, if you want them (Android)
+## Step 5. The Android app, if you want it
 
-A web app can't put widgets on the home screen by itself. They come as a second, tiny app, `widget.apk`, which lies next to the other files.
+`Sangeetam.apk` lies next to the other files. It is the same Sangeetam without Chrome, and it can do what a website can't: widgets that show the song, and a large player over the lock screen.
 
-1. In Sangeetam on the phone open **Settings** and tap **Widgets for the home screen**, then **Download the widget app**.
+1. On the phone open `https://YOUR-GITHUB-USERNAME.github.io/Sangeetam/Sangeetam.apk`, or in Sangeetam go to **Settings**, **The Android app**, **Download the app**.
 2. Open the downloaded file. The first time, Android asks whether Chrome may install apps: allow it. Android also warns about every app that isn't from the Play Store.
-3. Open **Sangeetam widget** and tap **Put it on the home screen** under the one you like: a world with buttons, a square one, or a row of buttons.
-
-The arrow in the corner of a widget brings another world. A tap on the world opens Sangeetam and plays the songs that live there. The widget app asks for no permission. It can't go online and can't see what you listen to, so a widget can't show the name of the song.
+3. A newer version goes over the old one. Your settings and the songs on the phone stay.
 
 ## When there is a new version
 
-1. Unzip the new `sangeetam.zip`, open the `sangeetam` folder and press Ctrl+A.
-2. On github.com open your `Sangeetam` repository, click **Add file**, then **Upload files**, and drag everything onto the page. (There are fewer than 100 files, which is what GitHub takes at once.) Files with the same name are replaced. Click **Commit changes**.
+1. On the PC unzip the new file, open the folder in it and press Ctrl+A.
+2. On github.com open your `Sangeetam` repository, click **Add file**, then **Upload files**, and drag everything onto the page. Files with the same name are replaced. Click **Commit changes**.
 3. Wait two or three minutes and open the app. It says that a new version is ready: tap **Update**. If it doesn't, close the app and open it again, or go to **Settings** and tap **Check for an update**.
+
+The Android app doesn't update itself from here. Download the new `Sangeetam.apk` for that.
 
 Pins, playlists, favourites, kept songs and your sign-in stay as they are. Nothing in Google has to be changed.
 
@@ -157,7 +161,7 @@ If the folder is mirrored from your PC by Google Drive for desktop, the copies a
 | Sangeetam isn't in Android's Share list | Chrome adds it a day or two after the update. To do it sooner, type `chrome://webapks` in Chrome's address bar, find Sangeetam, tap **Update**, and close the app. |
 | Nothing moves, or an older phone feels slow | Settings, under Look, has **Lively** and **Calm**. If your phone is set to remove animations, the app starts calm until you choose Lively. |
 | The world is a plain record | The phone or the browser has 3D switched off, or the world has not been fetched yet and there is no internet. |
-| Android refuses to install the widget | Settings, Apps, Special app access, **Install unknown apps**, Chrome. If **Play Protect** asks, choose to install it anyway, or leave it: the app itself doesn't need it. |
+| Android refuses to install the app | Settings, Apps, Special app access, **Install unknown apps**, Chrome. If **Play Protect** asks, choose to install it anyway, or leave it and use the website. |
 | The play button of a widget starts another app | Android gives the button to the app that played last. Start a song in Sangeetam once. |
 | You forgot the PIN | On the lock screen tap **Forgot the PIN?** and sign in with the same Google account. |
 
@@ -171,4 +175,4 @@ The site is public, so anyone with the address can open the app. Nobody can sign
 
 ## Changing the app
 
-The source is in `source.zip`. Unzip it, run `npm install`, change something in `src`, and run `npm run build`. The new app is in `dist`. The small worlds are described in `build/worlds` and made with `node build/worlds/make.mjs`; the widget app is in `widget`.
+The source is in `source.zip`. Unzip it, run `npm install`, change something in `src`, and run `npm run build`. The new app is in `dist`. The small worlds are described in `build/worlds` and made with `node build/worlds/make.mjs`; the Android app is in `droid`.
