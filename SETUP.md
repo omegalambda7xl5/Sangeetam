@@ -68,19 +68,19 @@ Pins, playlists, favourites, kept songs and your sign-in stay as they are. Nothi
 
 **Library** has its pages side by side: push the page to the left or right, or tap a name at the top. It can be a grid, a small grid, large pictures, a list, folded, or records on a shelf, with the button beside the sorting. Each tab remembers its own layout. Songs can be sorted by quality, by your stars or by when you last heard them. The **filter** button narrows them down: never played, in Telugu letters, FLAC only, on this phone, and so on.
 
-**Search** also looks inside the lyrics that are on the phone: type a few words and tap the button under the results.
+**Search** also looks inside the lyrics that are on the phone: type a few words and tap the button under the results. A name with a spelling mistake is found too, when nothing fits exactly.
 
-**A song's menu (⋮)** has Play next, Add to queue, Favourite, Keep, playlists, songs like this, stars and a note, details, and **Open in Google Drive**. Hold a finger on a song to choose several. What you take out of the queue, a playlist or the phone comes back with **Undo** for a few seconds.
+**A song's menu (⋮)** has Play next, Add to queue, Favourite, Keep, playlists, songs like this, stars and a note, details, and **Open in Google Drive**. **Not for 30 days** lets a song rest: shuffles and mixes leave it out, its album still plays it. Hold a finger on a song to choose several; hold a second one further down and everything between them is chosen too. What you take out of the queue, a playlist or the phone comes back with **Undo** for a few seconds.
 
 **The song at the bottom** follows your finger: swipe it sideways for the next or the previous song. Tap it or pull it up, and it grows into the playing screen. You can stop halfway and let go; it goes where you were pushing it. Its line swings like a string while the music plays.
 
 **The menu** under it folds into one round button when you scroll down, so that you see more. Scroll up a little, or tap the button, and it opens again. You can also hold the coloured mark and slide it along.
 
-**On the playing screen** swipe sideways for the next song, down to close, and tap twice on the left or right half to jump 10 seconds. Drag along the wave to move through the song. Tap the singer or the album under the title to go there.
+**On the playing screen** swipe sideways for the next song, down to close, and tap twice on the left or right half to jump 10 seconds. Drag along the wave to move through the song. Pull the finger up while you drag and it goes slowly; pull it further up and let go, and nothing has changed. Tap the singer or the album under the title to go there.
 
 - Under the wave is the kind of file, for example `FLAC 24-bit 96 kHz 1,743 kbps`. The small cloud means it is coming from Drive, the small phone that it is already on the phone. Tap it for everything the app knows about the file, and to choose how much of it to show. It can also stand beside every song in the lists.
 - The world above turns with the song. The sun rises at the start and sets at the end, and the lamps come on for the last part. Push the world with a finger to spin it. Tap its name to choose another place for this album, or to keep one light: day, sunset, night, or like outside. *Sand* (it has another name in other looks) brings back the picture of the look.
-- *Lyrics* come from inside the song, from a `.lrc` file with the same name in the same Drive folder, or from what you paste. **Time the lines** lets you tap along once so the words follow the singer.
+- *Lyrics* come from inside the song, from a `.lrc` file with the same name in the same Drive folder, or from what you paste. **Time the lines** lets you tap along once so the words follow the singer. The button above Telugu lyrics adds the same words in English letters, or shows only those.
 - The Kakatiya gate stands round the picture. A tap on the Nandi on the right brings the next song, the one on the left the song before. It can be switched off in Settings.
 - *Mark* remembers the moment you are at. Hold a line of the lyrics to colour it or to write beside it. Marks show on the wave.
 - **⋮**, then **Display** has the size and kind of the letters, one line at a time, lyrics that move by themselves, brightness, warm light, keeping the screen on, and full screen.
@@ -103,7 +103,9 @@ FLAC and WAV files are five to ten times as large as an MP3. After you have play
 
 **Files from the phone.** Settings and the tab On this phone have **Play a file from this phone**. On Android you can also share a song from another app to Sangeetam, on the PC you can drop files on the window. They play from where they are and are not put into your library.
 
-**Settings** has the looks, all in one row to swipe through, each in light and dark, most of them in black too. **See all** shows the twenty of them and says what each one does. **Another look every day** lets them take turns. Below that you choose how much moves: **Lively** or **Calm**. Under **On the go** you choose what may be streamed over mobile data and see how much was used this month. Further down are blending songs into each other, even loudness, a voice that says the name of each song, a car screen with very large buttons, a lock with a PIN or your fingerprint, and a list of every address the app has contacted.
+**Your year in music** is on Home from the middle of December to the middle of January: hours, singers, songs and the song of each month. You can save it as a picture.
+
+**Settings** has a search at the top: type *dark*, *bass* or *storage* and tap what you want. It has the looks, all in one row to swipe through, each in light and dark, most of them in black too. **See all** shows all of them and says what each one does. **Another look every day** lets them take turns. Below that you choose how much moves: **Lively** or **Calm**. Under **On the go** you choose what may be streamed over mobile data and see how much was used this month. Further down are how songs are shuffled (what you heard in the last days comes later, or pure chance), blending songs into each other, even loudness, a voice that says the name of each song, a car screen with very large buttons, a lock with a PIN or your fingerprint, and a list of every address the app has contacted.
 
 The voice is the one that is on your phone. For names in Telugu letters the phone needs a Telugu voice; you find it in the phone's settings under text to speech. Voices that work through a server are never used.
 
