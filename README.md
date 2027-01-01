@@ -11,9 +11,11 @@ A music player for the songs in your own Google Drive. It runs in Chrome on a ph
 - Streams MP3, M4A, FLAC, OGG, OPUS and WAV from Drive, and shows the file type, bitrate and sample rate while a song plays.
 - Keeps albums, singers or folders on the phone for offline.
 - On a slow connection it loads a song completely before it starts, or plays a small MP3 copy of a FLAC file.
-- Finds Telugu songs typed in English letters: `brahmam` finds బ్రహ్మం.
+- Finds Telugu songs typed in English letters: `brahmam` finds బ్రహ్మం. It forgives spelling mistakes, and shows Telugu lyrics in English letters.
 - Has 23 looks. Phone 8.1 follows the music app of Windows Phone 8.1, Cheriyal the scroll paintings of Telangana.
 - Has an equaliser with 105 presets, a sleep timer, lyrics, notes, playlists and a low power mode.
+- Shuffles with fewer repeats, lets a song rest for 30 days, and sums up the month and the year.
+- One line for everything: press Ctrl K, or the button in Search, and type what you want to do.
 - The Android app adds widgets with the playing song and a player over the lock screen.
 
 ## Privacy
