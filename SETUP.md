@@ -105,6 +105,8 @@ FLAC and WAV files are five to ten times as large as an MP3. After you have play
 
 **Your year in music** is on Home from the middle of December to the middle of January: hours, singers, songs and the song of each month. You can save it as a picture.
 
+**Commands** do things without looking for them: the button at the top of Search, or Ctrl K on a computer (⌘ K on a Mac). Type *sleep*, *equaliser*, a song or a singer, and press Enter. The arrow beside **Play** has play next, add to the queue, and only what you have not heard. Above a folder is the way to it; tap a step to go there.
+
 **Settings** has a search at the top: type *dark*, *bass* or *storage* and tap what you want. It has the looks, all in one row to swipe through, each in light and dark, most of them in black too. **See all** shows all of them and says what each one does. **Another look every day** lets them take turns. Below that you choose how much moves: **Lively** or **Calm**. Under **On the go** you choose what may be streamed over mobile data and see how much was used this month. Further down are how songs are shuffled (what you heard in the last days comes later, or pure chance), blending songs into each other, even loudness, a voice that says the name of each song, a car screen with very large buttons, a lock with a PIN or your fingerprint, and a list of every address the app has contacted.
 
 The voice is the one that is on your phone. For names in Telugu letters the phone needs a Telugu voice; you find it in the phone's settings under text to speech. Voices that work through a server are never used.
