@@ -50,6 +50,16 @@ You don't have to wait for an upload to finish. New songs turn up in the app by 
 2. Open the downloaded file. The first time, Android asks whether Chrome may install apps: allow it. Android also warns about every app that isn't from the Play Store.
 3. A newer version goes over the old one. Your settings and the songs on the phone stay.
 
+## Step 6. YouTube Music, if you want it
+
+The tab **YT Music** is for songs that are not in your library. It shows only music, no Shorts and no other videos. It asks YouTube for nothing until you switch it on there.
+
+1. Open **https://console.cloud.google.com/apis/library/youtube.googleapis.com** in the same project, with the account you made the Client ID with. Press **Enable** and wait a minute or two.
+2. In Sangeetam open the tab **YT Music** and press **Switch it on**. Google asks whether the app may look at your YouTube account. It can change nothing there.
+3. Type a song and press the search key, or paste a link from YouTube or YouTube Music.
+
+Google allows 100 searches a day for your project. Playlists, saved songs and pasted links do not count as searches. YouTube plays only while its video is on the screen, with its advertisements. That is YouTube's rule for every app. The button with the arrow opens the song in YouTube Music, which can go on with the screen off if you have Premium. The gear in the tab has repeat, shuffle, speed, songs only and more. Settings has a switch that takes the tab away.
+
 ## When there is a new version
 
 1. On the PC unzip the new file, open the folder in it and press Ctrl+A.

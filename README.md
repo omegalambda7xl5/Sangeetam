@@ -16,11 +16,12 @@ A music player for the songs in your own Google Drive. It runs in Chrome on a ph
 - Has an equaliser with 105 presets, a sleep timer, lyrics, notes, playlists and a low power mode.
 - Shuffles with fewer repeats, lets a song rest for 30 days, and sums up the month and the year.
 - One line for everything: press Ctrl K, or the button in Search, and type what you want to do.
+- A YouTube Music tab for songs you do not have: only music, your playlists, and YouTube's own player. Off until you switch it on.
 - The Android app adds widgets with the playing song and a player over the lock screen.
 
 ## Privacy
 
-There is no server, no analytics and no advertising. The app talks to Google sign-in and Google Drive and to nothing else. It can only read your Drive. The one exception is deleting copies of songs, and Google asks for that permission at that moment.
+There is no server, no analytics and no advertising. The app talks to Google sign-in and Google Drive, and to YouTube only if you switch on its tab. It can only read your Drive. The one exception is deleting copies of songs, and Google asks for that permission at that moment.
 
 ## Trying it
 
@@ -43,4 +44,4 @@ The website is then in `dist`. The Android app is in `droid`; the top of `droid/
 
 The fonts, icons and the MP3 encoder come from other people. Their notices are in [LICENSES.txt](LICENSES.txt).
 
-Sangeetam is not connected with Google or Microsoft.
+Sangeetam is not connected with Google, YouTube or Microsoft. By using the YouTube tab you agree to [YouTube's terms](https://www.youtube.com/t/terms); see also [Google's privacy policy](https://policies.google.com/privacy). You can take the permission back at [myaccount.google.com/connections](https://myaccount.google.com/connections).
